@@ -20062,5 +20062,21 @@
         "rnk2WnAmt": 65993802,
         "rnk3WnNope": 3058,
         "rnk3WnAmt": 1596973
+    },
+    {
+        "ltEpsd": 1255,
+        "tm1WnNo": 4,
+        "tm2WnNo": 14,
+        "tm3WnNo": 16,
+        "tm4WnNo": 23,
+        "tm5WnNo": 31,
+        "tm6WnNo": 45,
+        "bnsWnNo": 27,
+        "rnk1WnNope": 14,
+        "rnk1WnAmt": 2038660849,
+        "rnk2WnNope": 73,
+        "rnk2WnAmt": 65162676,
+        "rnk3WnNope": 3266,
+        "rnk3WnAmt": 1456484
     }
 ]
